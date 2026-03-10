@@ -1,0 +1,15 @@
+# Gems
+*.gem
+.bundle/
+vendor/bundle
+
+# RDoc
+doc/
+rdoc/
+
+# Environment
+.env
+.env.local
+
+# OS
+.DS_Store
